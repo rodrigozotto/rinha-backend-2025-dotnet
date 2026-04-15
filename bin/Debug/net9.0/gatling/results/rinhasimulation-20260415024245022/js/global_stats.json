@@ -1,0 +1,73 @@
+{
+    "name": "Global Information",
+    "numberOfRequests": {
+        "total": 120,
+        "ok": 120,
+        "ko": 0
+    },
+    "minResponseTime": {
+        "total": 3,
+        "ok": 3,
+        "ko": 0
+    },
+    "maxResponseTime": {
+        "total": 17592,
+        "ok": 17592,
+        "ko": 0
+    },
+    "meanResponseTime": {
+        "total": 4766,
+        "ok": 4766,
+        "ko": 0
+    },
+    "standardDeviation": {
+        "total": 4440,
+        "ok": 4440,
+        "ko": 0
+    },
+    "percentiles1": {
+        "total": 4042,
+        "ok": 4042,
+        "ko": 0
+    },
+    "percentiles2": {
+        "total": 8335,
+        "ok": 8335,
+        "ko": 0
+    },
+    "percentiles3": {
+        "total": 11937,
+        "ok": 11937,
+        "ko": 0
+    },
+    "percentiles4": {
+        "total": 15743,
+        "ok": 15743,
+        "ko": 0
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "count": 25,
+    "percentage": 21
+},
+    "group2": {
+    "name": "800 ms < t < 1200 ms",
+    "count": 22,
+    "percentage": 18
+},
+    "group3": {
+    "name": "t > 1200 ms",
+    "count": 73,
+    "percentage": 61
+},
+    "group4": {
+    "name": "failed",
+    "count": 0,
+    "percentage": 0
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 4.8,
+        "ok": 4.8,
+        "ko": 0
+    }
+}

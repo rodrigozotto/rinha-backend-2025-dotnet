@@ -1,0 +1,80 @@
+﻿version: '3.8'
+
+services:
+  nginx:
+    image: nginx:latest
+    container_name: nginx
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - "9999:9999"
+    deploy:
+      resources:
+        limits:
+          cpus: "0.15"
+          memory: "35MB"
+    depends_on:
+      - api1
+      - api2
+    networks:
+      - payment-network
+
+  api1: &api
+    build: .
+    image: rrodrigoantonio/rinha-api:latest
+    deploy:
+      resources:
+        limits:
+          cpus: "0.40"
+          memory: "90MB"
+    environment:
+      - DB_CONNECTION=Host=db;Database=rinha;Username=admin;Password=123;Maximum Pool Size=100;
+      - REDIS_CONNECTION=rinha-redis:6379
+      - PROCESSOR_URL=http://payment-processor-default:8080/payments
+    depends_on:
+      db:
+        condition: service_healthy
+      rinha-redis:
+        condition: service_started
+    networks:
+      - payment-network
+
+  api2:
+    <<: *api
+
+  db:
+    image: postgres:16-alpine
+    container_name: rinha-db
+    deploy:
+      resources:
+        limits:
+          cpus: "0.35"
+          memory: "85MB"
+    environment:
+      POSTGRES_DB: rinha
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: 123
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d rinha"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - payment-network
+
+  rinha-redis:
+    image: redis:alpine
+    container_name: rinha-redis
+    deploy:
+      resources:
+        limits:
+          cpus: "0.15"
+          memory: "50MB"
+    networks:
+      - payment-network
+
+networks:
+  payment-network:
+    name: payment-processor

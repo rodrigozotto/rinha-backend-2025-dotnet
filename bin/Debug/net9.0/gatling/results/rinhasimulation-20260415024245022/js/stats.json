@@ -1,0 +1,239 @@
+{
+  "type": "GROUP",
+"name": "Global Information",
+"path": "",
+"pathFormatted": "group_missing-name-b06d1",
+"stats": {
+    "name": "Global Information",
+    "numberOfRequests": {
+        "total": 120,
+        "ok": 120,
+        "ko": 0
+    },
+    "minResponseTime": {
+        "total": 3,
+        "ok": 3,
+        "ko": 0
+    },
+    "maxResponseTime": {
+        "total": 17592,
+        "ok": 17592,
+        "ko": 0
+    },
+    "meanResponseTime": {
+        "total": 4766,
+        "ok": 4766,
+        "ko": 0
+    },
+    "standardDeviation": {
+        "total": 4440,
+        "ok": 4440,
+        "ko": 0
+    },
+    "percentiles1": {
+        "total": 4042,
+        "ok": 4042,
+        "ko": 0
+    },
+    "percentiles2": {
+        "total": 8335,
+        "ok": 8335,
+        "ko": 0
+    },
+    "percentiles3": {
+        "total": 11937,
+        "ok": 11937,
+        "ko": 0
+    },
+    "percentiles4": {
+        "total": 15743,
+        "ok": 15743,
+        "ko": 0
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "count": 25,
+    "percentage": 21
+},
+    "group2": {
+    "name": "800 ms < t < 1200 ms",
+    "count": 22,
+    "percentage": 18
+},
+    "group3": {
+    "name": "t > 1200 ms",
+    "count": 73,
+    "percentage": 61
+},
+    "group4": {
+    "name": "failed",
+    "count": 0,
+    "percentage": 0
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 4.8,
+        "ok": 4.8,
+        "ko": 0
+    }
+},
+"contents": {
+"req_post-payment-da526": {
+        "type": "REQUEST",
+        "name": "Post Payment",
+"path": "Post Payment",
+"pathFormatted": "req_post-payment-da526",
+"stats": {
+    "name": "Post Payment",
+    "numberOfRequests": {
+        "total": 60,
+        "ok": 60,
+        "ko": 0
+    },
+    "minResponseTime": {
+        "total": 2817,
+        "ok": 2817,
+        "ko": 0
+    },
+    "maxResponseTime": {
+        "total": 17592,
+        "ok": 17592,
+        "ko": 0
+    },
+    "meanResponseTime": {
+        "total": 8422,
+        "ok": 8422,
+        "ko": 0
+    },
+    "standardDeviation": {
+        "total": 3316,
+        "ok": 3316,
+        "ko": 0
+    },
+    "percentiles1": {
+        "total": 8494,
+        "ok": 8494,
+        "ko": 0
+    },
+    "percentiles2": {
+        "total": 10418,
+        "ok": 10418,
+        "ko": 0
+    },
+    "percentiles3": {
+        "total": 14898,
+        "ok": 14898,
+        "ko": 0
+    },
+    "percentiles4": {
+        "total": 16585,
+        "ok": 16585,
+        "ko": 0
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group2": {
+    "name": "800 ms < t < 1200 ms",
+    "count": 0,
+    "percentage": 0
+},
+    "group3": {
+    "name": "t > 1200 ms",
+    "count": 60,
+    "percentage": 100
+},
+    "group4": {
+    "name": "failed",
+    "count": 0,
+    "percentage": 0
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 2.4,
+        "ok": 2.4,
+        "ko": 0
+    }
+}
+    },"req_get-summary-5a9c1": {
+        "type": "REQUEST",
+        "name": "Get Summary",
+"path": "Get Summary",
+"pathFormatted": "req_get-summary-5a9c1",
+"stats": {
+    "name": "Get Summary",
+    "numberOfRequests": {
+        "total": 60,
+        "ok": 60,
+        "ko": 0
+    },
+    "minResponseTime": {
+        "total": 3,
+        "ok": 3,
+        "ko": 0
+    },
+    "maxResponseTime": {
+        "total": 7546,
+        "ok": 7546,
+        "ko": 0
+    },
+    "meanResponseTime": {
+        "total": 1111,
+        "ok": 1111,
+        "ko": 0
+    },
+    "standardDeviation": {
+        "total": 1307,
+        "ok": 1307,
+        "ko": 0
+    },
+    "percentiles1": {
+        "total": 860,
+        "ok": 860,
+        "ko": 0
+    },
+    "percentiles2": {
+        "total": 1119,
+        "ok": 1119,
+        "ko": 0
+    },
+    "percentiles3": {
+        "total": 2398,
+        "ok": 2398,
+        "ko": 0
+    },
+    "percentiles4": {
+        "total": 6633,
+        "ok": 6633,
+        "ko": 0
+    },
+    "group1": {
+    "name": "t < 800 ms",
+    "count": 25,
+    "percentage": 42
+},
+    "group2": {
+    "name": "800 ms < t < 1200 ms",
+    "count": 22,
+    "percentage": 37
+},
+    "group3": {
+    "name": "t > 1200 ms",
+    "count": 13,
+    "percentage": 22
+},
+    "group4": {
+    "name": "failed",
+    "count": 0,
+    "percentage": 0
+},
+    "meanNumberOfRequestsPerSecond": {
+        "total": 2.4,
+        "ok": 2.4,
+        "ko": 0
+    }
+}
+    }
+}
+
+}

@@ -1,0 +1,10 @@
+{
+  "simulation": "RinhaSimulation",
+  "simulationId": "rinhasimulation",
+  "start": 1776220965022,
+  "description": "dqw",
+  "scenarios": ["Rinha de Pagamentos"],
+  "assertions": [
+
+  ]
+}

@@ -1,0 +1,6 @@
+echo "bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo" > .gitignore

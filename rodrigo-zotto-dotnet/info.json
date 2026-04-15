@@ -1,0 +1,10 @@
+{
+    "name": "Rodrigo Antonio Zotto",
+    "social": ["https://www.linkedin.com/in/rodrigozotto/", "https://github.com/rodrigozotto"],
+    "source-code-repo": "https://github.com/rodrigozotto/rinha-backend-2025-dotnet",
+    "langs": ["csharp", "dotnet9"],
+    "storages": ["postgresql", "redis"],
+    "messaging": ["channels"],
+    "load-balancers": ["nginx"],
+    "other-technologies": ["dapper", "low-latency-async-worker"]
+}
